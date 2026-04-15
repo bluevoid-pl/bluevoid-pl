@@ -1,19 +1,25 @@
-import { createFileRoute } from "@tanstack/react-router"
-import { Button } from "@/components/ui/button"
+import { createFileRoute } from "@tanstack/react-router";
+import { Button } from "@/components/ui/button";
 
-export const Route = createFileRoute("/")({ component: App })
+export const Route = createFileRoute("/")({ component: App });
 
 function App() {
-  return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
-        </div>
-      </div>
-    </div>
-  )
+	return (
+		<div className="flex min-h-svh p-6">
+			<div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
+				<div>
+					<h1 className="font-medium">Blue Void</h1>
+					<p>Powodzenia na maturze</p>
+					<p>
+						Materiały SQL:{" "}
+						<Button asChild variant={"link"}>
+							<a href="https://github.com/bluevoid-pl/kurs-mysql-materialy/blob/main/Readme.md">
+								Github
+							</a>
+						</Button>
+					</p>
+				</div>
+			</div>
+		</div>
+	);
 }
